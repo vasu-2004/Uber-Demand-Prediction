@@ -2,6 +2,8 @@ Uber-Demand-Prediction
 ==============================
 
 A short description of the project.
+<img width="1051" height="817" alt="image" src="https://github.com/user-attachments/assets/03bf4152-5cb5-4a30-91d6-7bd1860c0f53" />
+
 
 Project Organization
 ------------
